@@ -1,0 +1,59 @@
+/* Selector universal
+*{
+    background-color: blue;
+} */
+
+/* Reseteo de estilos básica basiquisima  
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+
+/* Variables */
+:root {
+    --color-de-acento: blue;
+    --color-de-fondo: #4BAFEB;
+    --color-de-texto: #492bb6;
+    --color-de-titulos: #0B75B5;
+
+    --borde-redondeado: 10px;
+}
+
+/* Selector de tipo o etiqueta */
+h1{
+    color: var(--color-de-titulos);
+    text-align: center;
+}
+
+/* ¿Como se controla el orden de CSS? 
+1. Importancia
+2. Especificidad
+3. Orden de las fuentes: hojas de estilo externa, estilos en línea, embebido (interno)
+
+Valores de especificidad, de mayor a menor: 
+1. !important - Le gana a todos, mayor especificidad, pero rompe las reglas. NO ES UNA BUENA PRÁCTICA.
+2. Estilos en línea -- Valor de 1000
+3. ID -- Valor de 100
+4. Clases, atributos y pseudo-clases -- Valor de 10
+5. Selectores de tipo y pseudo- elementos -- Valor de 1
+6. Selector universal -- Valor de 0
+*/
+
+/* Estilo con selector ID
+#titulo-principal{
+    color: burlywood;
+} */
+
+/* Suma de especificidad: Selector de etiqueta + id = 101id="titulo-principal"
+h1#titulo-principal{
+    color: var(--color-de-titulos);
+} */
+
+.listas-ordenadas{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: var(--color-de-texto);
+/*  padding: 50px 20px 90px 5px; TRouBle: Top Right Bottom Left */
+/*  border: 3px solid darkblue;
+    margin: 100px; */
+}

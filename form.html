@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ¡Contáctanos! </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <!-- <img src="" alt=""> Aquí va un logo -->
+        <nav>
+            <ul> <!-- Lista desordenada -->
+                <li>Spoiler</li> <!-- Elementos de la lista -->
+                <li>11 Razones</li>
+                    <ol>
+                        <li>No te has ido y ya te extraño</li>
+                        <li>Igual</li>
+                        <li>Más</li>
+                    </ol>
+                <li>Alpha</li>
+                <li>Cuarto azúl</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1> Para recibir colaboraciones o patrocinios llena este formulario </h1>
+            <form action="https://formsubmit.co/luiz01rdz@gmail.com" method="POST"> <!-- El valor del atributo action es la URL a donde enviaremos la informaci+on del formulario -->
+                <fieldset> <!-- Perimte agrupar campos de información -->
+                    <legend> Información básica</legend>
+                    <label for="nombre">
+                        Nombre(s): <input name="nombre" id="nombre" type="text" placeholder="BlancaNieves" required>
+                    </label><br>
+                    <label for="apellidos">
+                        Apellidos: <input id="apellidos" type="text" placeholder="Pérez" required>
+                    </label><br>
+                    <label for="correo">
+                        Correo electrónico: <input id="correo" type="email" >
+                    </label><br>
+                    <label for="telefono">
+                        Teléfono: <input id="telefono" type="tel" placeholder="8157489658">
+                    </label>
+                </fieldset>
+                <fieldset>
+                    <legend> Datos de colaboración </legend>
+                    <span> 🔹🔷 Si deseas colaborar, tienes que probar que eres un verdadero fan de Aitana 🔷🔹 </span><br>
+                    <label for="album">
+                        Álbum favorito: <input type="text" id="album">
+                    </label><br>
+                    <label for="fecha">
+                        Fecha de colaboración: <input type="date" id="fecha">
+                    </label><br>
+                    <span> Lugar de colaboración: </span><br>
+                    <label for="casino">
+                        <input type="radio" id="casino" name="lugar-de-colaboración" value="Casino Oasis"> Casino "Oasis"
+                    </label>
+                    <label for="parque">
+                        <input type="radio" id="parque" name="lugar-de-colaboración"> Parque "Fundidora"
+                    </label>
+                    <label for="zocalo">
+                        <input type="radio" id="zocalo" name="lugar-de-colaboración"> Zócalo
+                    </label>
+                </fieldset>
+
+                <label for="verificacion">
+                    <input id="verificacion" type="checkbox" required> Acepto términos y condiciones
+                </label><br>
+                <!-- Botón con input del tipo submit -->
+                <!-- <input type="submit"> --> 
+                <!-- Etiqueta semántica para botón -->
+                <button> Enviar </button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
